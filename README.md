@@ -16,7 +16,7 @@ Clone the repo, drop in a free OpenRouter key (plus optional `treg`), and run yo
      - **Copy-paste & 1-click launch prompts** for **Lovable**, **Claude**, and **ChatGPT**
      - Persistent plan history stored in `localStorage` + `.data/plans.json`
 2. **Beat a Site (`/:domain` · `POST /api/plot`)**
-   - Paste any business domain (e.g., `calm.com`, `notion.so`, `duolingo.com`) or visit `http://localhost:5173/calm.com` directly.
+   - Paste any business domain (e.g., `calm.com`, `notion.so`, `duolingo.com`) or visit `http://localhost:47321/calm.com` directly.
    - Live-scrapes the site & `/pricing` page via **`treg.web.extract`**, scans live HTML for **ad & analytics tracking pixels** (Meta Pixel, Google Ads/GTM, TikTok Pixel, LinkedIn, Stripe, PostHog, etc.), searches public revenue/ad/complaint intel via **`treg.web.search`**, and synthesizes a 5-tab competitive teardown:
      - **Money**: Revenue vs profit donut chart, pricing bars, revenue trick, and your counter-pricing moves
      - **Ads**: Traffic split, paid channels matrix, detected live pixels, and 1-click Meta/Google/TikTok Ad Library links
@@ -70,14 +70,14 @@ bun run dev:bun
 npm run dev
 ```
 
-Open **[http://localhost:5173](http://localhost:5173)** (or go straight to `http://localhost:5173/calm.com` to tear down a live site!).
+Open **[http://localhost:47321](http://localhost:47321)** (or go straight to `http://localhost:47321/calm.com` to tear down a live site!).
 
 ### 4. Production build (single-port server)
 
 ```bash
 bun run build
 bun run start:bun
-# Serves both API and built UI on http://localhost:3001
+# Serves both API and built UI on http://localhost:47322
 ```
 
 ---

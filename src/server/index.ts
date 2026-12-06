@@ -207,7 +207,7 @@ if (fs.existsSync(distClientDir)) {
   });
 }
 
-const port = Number(process.env.PORT || 3001);
+const port = Number(process.env.PORT || 47322);
 console.log(`\n  ⚡ Plotted Open API listening on http://localhost:${port}`);
 console.log(`     OpenRouter model: ${process.env.OPENROUTER_MODEL || DEFAULT_FREE_MODELS[0]}`);
 console.log(`     OpenRouter key:   ${process.env.OPENROUTER_API_KEY ? "configured" : "not set (use .env or UI settings)"}\n`);
