@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Geist", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --color-cobalt: #2340FF;
+  --color-ink: #0A0A0A;
+  --color-sun: #FFE14D;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: var(--font-sans);
+    color: #0a0a0a;
+    background: #ffffff;
+  }
+
+  button,
+  a {
+    cursor: pointer;
+  }
+}
+
+/* Exact reverse-engineered Plotted white & cobalt blueprint grid surfaces */
+.bg-blueprint {
+  background-color: #ffffff;
+  background-image:
+    linear-gradient(rgba(35, 64, 255, 0.1) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(35, 64, 255, 0.1) 1px, transparent 1px),
+    linear-gradient(rgba(35, 64, 255, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(35, 64, 255, 0.045) 1px, transparent 1px);
+  background-size: 120px 120px, 120px 120px, 24px 24px, 24px 24px;
+}
+
+.bg-blueprint-blue {
+  background-color: #2340ff;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.16) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.16) 1px, transparent 1px),
+    linear-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+  background-size: 120px 120px, 120px 120px, 24px 24px, 24px 24px;
+}
+
+.kicker {
+  font-family: var(--font-mono);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+@keyframes pfIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.pf-in {
+  animation: pfIn 0.25s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
